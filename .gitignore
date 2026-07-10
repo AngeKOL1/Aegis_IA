@@ -1,0 +1,39 @@
+# ── Entornos y caché de Python ─────────────────
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# ── DATA — va aparte, no al repo ───────────────
+datos/raw/
+datos/video/*/
+datos/audio/peligro/
+datos/audio/normal/
+datos/video_prueba/
+!datos/video/.gitkeep
+
+# Mantener los scripts y el dataset de texto (es liviano)
+!datos/*.py
+!datos/datos.json
+!datos/scripts_dataset/
+!datos/audio/*.py
+!datos/video/*.py
+
+# ── Modelos entrenados (pesados, van aparte) ───
+modelos/*.pt
+modelos/*.tflite
+modelos/*.onnx
+
+# ── Salidas generadas ──────────────────────────
+evidencias/
+reportes/
+tokenizador/vocab.json
+
+# ── Frontend ───────────────────────────────────
+aegis-dashboard/node_modules/
+aegis-dashboard/dist/
+
+# ── Sistema ────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log

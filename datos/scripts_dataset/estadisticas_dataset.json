@@ -1,0 +1,11 @@
+{
+  "total": 12891,
+  "por_clase": {
+    "normal": 8671,
+    "acecho": 12,
+    "manipulacion": 2603,
+    "arrebato": 1593,
+    "huida": 12
+  },
+  "minimo_recomendado": 30
+}
